@@ -31,8 +31,8 @@ with col_title:
     st.write("Real-time Sales & Payment Analytics")
 
 # --- CLOUD CONFIG ---
-URL = "https://llayuhozckyudnppdyzu.supabase.co".strip()
-KEY = "sb_publishable_1LzvSfd62KF-S5Co9KDGhQ_aLhOPkNm".strip()
+URL = "enter your supabase url".strip()
+KEY = "enter your supabase api key".strip()
 
 try:
     # Initialize connection
@@ -86,3 +86,4 @@ try:
 except Exception as e:
 
     st.error(f"⚠️ Connection Error: {e}")
+
