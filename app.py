@@ -12,8 +12,8 @@ from lipana import Lipana
 # ==========================================
 # UPDATED CLIENT CONFIGURATION
 # ==========================================
-URL = "your_supabase_url".strip()
-KEY = "your_supabase_key".strip()
+URL = "https://llayuhozckyudnppdyzu.supabase.co".strip()
+KEY = "sb_publishable_1LzvSfd62KF-S5Co9KDGhQ_aLhOPkNm".strip()
 supabase = create_client(URL, KEY)
 
 # Lipana M-Pesa (Set to sandbox for testing)
@@ -260,4 +260,5 @@ class ShopPOS:
         self.root.after(60000, self.periodic_sync)
 
 if __name__ == "__main__":
+
     root = tk.Tk(); app = ShopPOS(root); root.mainloop()
