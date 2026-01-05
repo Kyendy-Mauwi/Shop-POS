@@ -1,0 +1,7 @@
+pandas
+supabase
+streamlit
+plotly
+streamlit-autorefresh
+requests
+lipana
