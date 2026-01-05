@@ -31,8 +31,8 @@ with col_title:
     st.write("Real-time Sales & Payment Analytics")
 
 # --- CLOUD CONFIG ---
-URL = "Your supabase_url".strip()
-KEY = "Your supabase_key".strip()
+URL = "https://llayuhozckyudnppdyzu.supabase.co".strip()
+KEY = "sb_publishable_1LzvSfd62KF-S5Co9KDGhQ_aLhOPkNm".strip()
 
 try:
     # Initialize connection
@@ -84,4 +84,5 @@ try:
         st.info("Connected to Cloud! Waiting for your first sale.")
 
 except Exception as e:
+
     st.error(f"⚠️ Connection Error: {e}")
